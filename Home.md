@@ -1,3 +1,5 @@
+![Banner](https://techwithzakir.github.io/Reckon-Constructions/banner.svg)
+
 # Construction Project Management on ERPNext: BOQ, Rate Analysis, Site Execution and Progress Billing
 
 Construction companies in Bangladesh run on BOQs, measurements, site progress and certificates, often tracked outside the ERP. **Reckon Constructions** by Reckon Technologies Ltd. is a Frappe/ERPNext v16 app that connects estimating to execution and billing while keeping standard ERPNext transactions authoritative.
